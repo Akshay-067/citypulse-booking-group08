@@ -1,0 +1,107 @@
+
+## KPIs
+KPI,Value
+Total Attended Bookings,850.0
+Total Slots Booked,1940.0
+Gross Booking Value ($),286839.88
+Total Voucher Discount ($),23337.71
+Net Booking Value ($),263502.09
+Average Booking Value ($),310.0
+
+
+## City_Revenue
+Center_Zone,Center_City,Booking_Count,Net_Booking_Value,ABV,Revenue_Share_%
+South,Bengaluru,225,68025.43,302.34,25.82
+West,Mumbai,217,66094.4,304.58,25.08
+West,Pune,153,50629.43,330.91,19.21
+North,Delhi,155,50075.13,323.07,19.0
+South,Hyderabad,100,28677.7,286.78,10.88
+
+
+## Service_Category
+Service_Category,Net_Booking_Value,Slots_Booked,Avg_Voucher_Discount_pct
+Home Consultation,87303.89,399,8.27
+Personal Styling,62299.49,380,7.92
+Wellness & Spa,59466.47,417,7.77
+Tech Repair,28111.11,339,8.64
+Fitness Studio,26321.13,405,8.2
+
+
+## Top5_Packages
+Package_Code,Net_Booking_Value
+PKG-HC-502,47162.83
+PKG-PS-202,28863.86
+PKG-WS-102,27357.91
+PKG-HC-501,24043.44
+PKG-WS-101,21260.76
+
+
+## Monthly_Revenue
+Booking_Month,Booking_Count,Net_Booking_Value,MoM_Growth_%
+2025-01,71,23853.35,
+2025-02,74,19215.52,-19.44
+2025-03,71,24750.65,28.81
+2025-04,61,18229.41,-26.35
+2025-05,67,21449.17,17.66
+2025-06,75,21686.94,1.11
+2025-07,75,22981.66,5.97
+2025-08,71,19723.22,-14.18
+2025-09,78,28388.8,43.94
+2025-10,70,24603.16,-13.33
+2025-11,59,17867.68,-27.38
+2025-12,78,20752.53,16.15
+
+
+## DayOfWeek
+Booking_DayOfWeek,Booking_Count,Total_Slots,Net_Booking_Value,Type
+Monday,116,261,38957.73,Weekday
+Tuesday,133,299,42928.07,Weekday
+Wednesday,131,306,41274.24,Weekday
+Thursday,104,226,31266.42,Weekday
+Friday,141,295,37678.4,Weekday
+Saturday,108,267,32003.46,Weekend
+Sunday,117,286,39393.77,Weekend
+
+
+## Membership_Tier
+Membership_Tier,Total_Net_BV,ABV,Avg_Voucher_Discount_pct,Repeat_Rate_%
+Gold,85213.03,342.22,8.19,29.82
+Platinum,30092.29,273.57,9.27,14.94
+Silver,93790.05,310.56,7.3,37.63
+Standard,54406.72,287.87,8.81,25.55
+
+
+## Status_Distribution
+Booking_Status,Count,Gross_BV,Count_%
+Attended,850,286839.88,76.51
+Cancelled,63,18953.66,5.67
+No-Show,132,46848.14,11.88
+Rescheduled,66,24536.09,5.94
+
+
+## Lead_Time_Analysis
+Lead_Bucket,Avg_Rating,NoShow_Rate_pct
+Same-Day (0d),4.62,8.87
+1-3 Days,4.49,13.3
+4-7 Days,4.12,12.57
+8-14 Days,3.49,6.41
+15+ Days,,
+
+
+## Voucher_Elasticity
+Voucher_Tier,Booking_Count,Avg_Slots_Booked,Avg_Net_BV
+0% (Full Price),330,2.28,347.15
+1%-10% (Low),281,2.18,287.29
+11%-20% (Medium),180,2.52,312.98
+>20% (Deep),59,2.03,201.36
+
+
+## Payment_Mode
+Payment_Mode,Booking_Count,Net_BV,ABV,Revenue_Share_%
+UPI,291,99746.39,342.77,37.85
+Credit Card,175,52677.05,301.01,19.99
+Debit Card,133,35184.75,264.55,13.35
+Pay at Venue,112,32399.76,289.28,12.3
+Digital Wallet,98,31994.41,326.47,12.14
+Unknown,41,11499.73,280.48,4.36
+
