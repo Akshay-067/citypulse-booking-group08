@@ -12,6 +12,14 @@ and produces business analytics reports.
 
 ---
 
+## Project Team
+
+Soham - AU25UG057
+Akshay - 
+Jyoshna -
+Thanuja -
+Abrar -
+
 ## Project Structure
 
 ```
