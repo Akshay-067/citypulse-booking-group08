@@ -14,11 +14,13 @@ and produces business analytics reports.
 
 ## Project Team
 
-Soham - AU25UG057
-Akshay - 
-Jyoshna -
-Thanuja -
-Abrar -
+| S.No | Name       | Roll No        | Role  |
+|------|------------|----------------|-------|
+| 1    | Soham | AU25UG057      | Member |
+| 2    | Akshay   | AU25UG057     | Owner |
+| 3    | Abrar   | AU25UG      | Member |
+| 4    | Jyoshna    | AU25UG026  | Member |
+| 5    | Thanuja   | AU25UG102      | Member |
 
 ## Project Structure
 
