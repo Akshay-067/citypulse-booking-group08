@@ -16,7 +16,7 @@ and produces business analytics reports.
 
 ```
 city-pulse-booking/
-├── readme.md               ← This file (Knowledge Base documentation)
+├── README.md               ← This file (Knowledge Base documentation)
 ├── setup.sh                ← One-time workspace setup script
 ├── requirement.txt         ← Python dependencies
 ├── data/
