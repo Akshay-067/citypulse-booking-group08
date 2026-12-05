@@ -18,7 +18,7 @@ and produces business analytics reports.
 |------|------------|----------------|-------|
 | 1    | Soham | AU25UG057      | Member |
 | 2    | Akshay   | AU25UG067     | Owner |
-| 3    | Abrar   | AU25UG      | Member |
+| 3    | Abrar   | AU25UG048     | Member |
 | 4    | Jyoshna    | AU25UG026  | Member |
 | 5    | Thanuja   | AU25UG102      | Member |
 
