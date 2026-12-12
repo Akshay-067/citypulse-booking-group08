@@ -1,0 +1,5 @@
+Lead_Time_Bucket,Mean_Experience_Rating,Booking_Count,Pearson_Correlation_All
+Same-Day,4.616875,160,-0.6278
+Short (1–3 days),4.476875000000001,480,-0.6278
+Standard (4–7 days),4.153061224489796,147,-0.6278
+Advance (>7 days),3.4619047619047616,63,-0.6278
