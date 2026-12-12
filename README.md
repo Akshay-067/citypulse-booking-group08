@@ -128,6 +128,7 @@ python scripts/analysis.py --status Cancelled
 ```
 pandas>=2.0.0
 numpy>=1.24.0
+matplotlib>=3.7.0
 ```
 
 ---
