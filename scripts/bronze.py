@@ -50,6 +50,23 @@ MAX_SLOTS = 20
 audit_log = []
 
 
+def parse_mixed_dates(series):
+    """Parse the 4 raw date formats without swapping day and month.
+
+    dayfirst=True is correct for DD/MM/YYYY but swaps day and month in
+    year-first strings (2025-02-06 would become 2025-06-02), so year-first
+    strings (YYYY-MM-DD, YYYY/MM/DD) are parsed with dayfirst=False.
+    """
+    series = series.str.strip()
+    year_first = series.str.match(r"^\d{4}[-/]", na=False)
+    parsed = pd.Series(pd.NaT, index=series.index, dtype="datetime64[ns]")
+    parsed[year_first] = pd.to_datetime(series[year_first], format="mixed",
+                                        dayfirst=False, errors="coerce")
+    parsed[~year_first] = pd.to_datetime(series[~year_first], format="mixed",
+                                         dayfirst=True, errors="coerce")
+    return parsed
+
+
 def log_step(step, df):
     """Record the row count after a cleaning step."""
     before = audit_log[-1][2] if audit_log else len(df)
@@ -65,8 +82,7 @@ def deduplicate(df):
     df = df.drop_duplicates()
 
     # A record is "valid" if its date can be parsed and its slot count is usable.
-    dates = pd.to_datetime(df["Appointment_Date"].str.strip(), format="mixed",
-                           dayfirst=True, errors="coerce")
+    dates = parse_mixed_dates(df["Appointment_Date"])
     slots = pd.to_numeric(df["Slots_Booked"].str.strip().str.lower()
                           .replace(WORD_NUMBERS), errors="coerce")
     is_valid = dates.notna() & slots.between(1, MAX_SLOTS)
@@ -103,9 +119,7 @@ def normalize_city(df):
 
 def parse_dates(df):
     """4. Parse mixed date formats and drop rows that cannot be parsed."""
-    df["Appointment_Date"] = pd.to_datetime(
-        df["Appointment_Date"], format="mixed", dayfirst=True, errors="coerce"
-    )
+    df["Appointment_Date"] = parse_mixed_dates(df["Appointment_Date"])
     df = df.dropna(subset=["Appointment_Date"])
     return df
 
