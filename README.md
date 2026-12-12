@@ -3,6 +3,16 @@
 A reproducible **Medallion pipeline** (Bronze → Silver → Gold → BI) built with `pandas`, `numpy` and `matplotlib`.
 It cleans a year (2025) of raw appointment-booking logs for wellness & lifestyle centers in **Mumbai, Pune, Bengaluru, Delhi and Hyderabad**, enriches them, computes leadership KPIs and renders 11 charts.
 
+## Project Team (Group 08)
+
+| S.No | Name | Roll No | Role | Contribution |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | Soham | AU25UG057 | Member | BI layer – `bi.py` (11 charts) |
+| 2 | Akshay | AU25UG067 | Owner | Repository setup, Silver layer – `silver.py` |
+| 3 | Abrar | AU25UG048 | Member | Silver layer – `silver.py`, README |
+| 4 | Thanuja | AU25UG102 | Member | Bronze layer – `bronze.py` (10 cleaning rules) |
+| 5 | Jyosha | AU25UG026 | Member |Gold layer – `gold.py` (10 analyses) |
+
 ## 1. Architecture
 
 | Layer | Script | Purpose | Reads | Writes |
@@ -19,8 +29,10 @@ city-pulse-booking/
 ├── requirement.txt
 ├── data/        raw_data.csv, bronze_data.csv, silver_data.csv
 ├── scripts/     bronze.py, silver.py, gold.py, bi.py
-└── reports/     gold_*.csv and 01…11_*.png
+└── reports/     
 ```
+
+> **Legacy files:** `scripts/clean.py`, `scripts/analysis.py`, `data/cleaned_booking_data.csv` and `data/booking_summary_report.csv` are from the first version of the project, before it was split into Bronze/Silver/Gold/BI layers. They are kept for reference only and are **not** part of the pipeline.
 
 ## 2. Setup & Run
 
@@ -33,6 +45,22 @@ python scripts/silver.py
 python scripts/gold.py --city ALL
 python scripts/bi.py
 ```
+
+**Windows (PowerShell), without `setup.sh`:**
+
+```powershell
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirement.txt
+New-Item -ItemType Directory -Force reports
+
+python scripts/bronze.py
+python scripts/silver.py
+python scripts/gold.py --city ALL
+python scripts/bi.py
+```
+
+Each script must run in this order: every layer reads the file written by the layer before it.
 
 ### CLI flags
 
