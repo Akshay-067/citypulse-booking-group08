@@ -2,7 +2,7 @@
 set -e
 
 echo "Initializing City Pulse Booking workspace..."
-mkdir -p data scripts
+mkdir -p data scripts reports
 
 if [ ! -d ".venv" ]; then
     python3 -m venv .venv
